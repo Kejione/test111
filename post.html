@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>从 0 到 1 设计一个舒服的个人网站 | 林野手记</title>
+  <meta name="description" content="一篇关于个人博客信息结构、视觉语言和交互体验的实践复盘。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="post-header">
+    <nav class="nav post-nav">
+      <a class="brand" href="index.html">林野手记</a>
+      <div class="nav-links">
+        <a href="index.html#posts">文章列表</a>
+        <button id="themeToggle" class="ghost-btn" type="button">切换主题</button>
+      </div>
+    </nav>
+    <div class="post-hero">
+      <p class="meta">2026-04-02 · 前端开发</p>
+      <h1>从 0 到 1 设计一个舒服的个人网站</h1>
+      <p class="subtitle">不是为了“看起来高级”，而是为了让读者愿意停留，愿意继续读下去。</p>
+    </div>
+  </header>
+
+  <main class="post-main">
+    <article class="post-content">
+      <h2>1. 先做结构，再做美化</h2>
+      <p>很多人做博客会先找漂亮模板，但真正决定体验的是信息结构。我的做法是先明确首页要回答三个问题：你是谁、你写什么、读者该往哪点。</p>
+      <p>当结构清晰之后，视觉只是在放大重点，而不是补救混乱。</p>
+
+      <h2>2. 视觉语言要统一</h2>
+      <p>我给网站定义了固定的设计变量：主色、强调色、正文颜色、留白尺度、标题字体和动画节奏。这样后续新增页面也能保持一致，不会越改越乱。</p>
+
+      <blockquote>
+        设计不是“加东西”，而是“做选择”。
+      </blockquote>
+
+      <h2>3. 让每个交互都有目的</h2>
+      <p>按钮 hover、卡片浮起、滚动渐入，这些效果并不是为了炫技，而是为了引导注意力。用户应该自然知道哪里可点，下一步能做什么。</p>
+      <p>如果一个动效不能改善理解或反馈，那它大概率不该出现。</p>
+
+      <h2>4. 持续迭代，保持轻量</h2>
+      <p>个人博客最重要的是能长期维护。我只保留最必要的页面和功能，把精力放在稳定输出内容上。网站应该服务内容，而不是反过来消耗创作动力。</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>想看更多文章？返回 <a href="index.html#posts">首页文章列表</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
